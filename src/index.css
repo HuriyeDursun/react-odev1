@@ -1,3 +1,4 @@
+/*
 :root {
   --text: #6b6375;
   --text-h: #08060d;
@@ -108,4 +109,10 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+*/
+body {
+  margin: 0;
+  background-color: #f8f9fa; /* gri/beyaz arka plan */
+  color: #212529; /* Koyu gri*/
 }
